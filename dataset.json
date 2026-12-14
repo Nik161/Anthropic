@@ -1,0 +1,11 @@
+[
+  {
+    "task": "Create a Python function that extracts the AWS account ID from an IAM ARN string like 'arn:aws:iam::123456789012:user/john'"
+  },
+  {
+    "task": "Write a regex pattern that matches valid AWS S3 bucket names (3-63 characters, lowercase letters, numbers, hyphens, and no consecutive hyphens)"
+  },
+  {
+    "task": "Create a JSON object representing an AWS IAM policy that allows a principal to read objects from a specific S3 bucket named 'my-data-bucket'"
+  }
+]
